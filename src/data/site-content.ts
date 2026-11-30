@@ -4,7 +4,7 @@ export const SITE = {
   name: "Unique Engineers",
   legalName: "Unique Engineers Limited",
   founded: 1992,
-  origin: "https://unique-engineers-website.vercel.app",
+  origin: "https://www.uniqueengineersltd.com",
   email: "info@uelimited.com",
   phone: "+91 124 419 2527",
   phoneHref: "tel:+911244192527",
