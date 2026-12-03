@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/button";
@@ -78,10 +77,10 @@ export default function CareersPage() {
               asChild
               className="rounded-full h-12 px-7 text-[15px] font-medium bg-[color:var(--paper)] text-[color:var(--ink-950)] hover:bg-[color:var(--ink-100)]"
             >
-              <Link href="/careers/openings">
-                Hiring status
+              <a href="https://app.hrengage.ai/uniqueengineers/unique_engineers_limited/careers/jobs">
+                View openings
                 <ArrowRight className="size-4 ml-1" aria-hidden />
-              </Link>
+              </a>
             </Button>
           </div>
         </div>
@@ -339,10 +338,10 @@ export default function CareersPage() {
                 asChild
                 className="rounded-full h-12 px-7 text-[15px] font-medium bg-[color:var(--accent-500)] text-[color:var(--paper)] hover:bg-[color:var(--accent-600)] shadow-[0_12px_26px_rgba(194,46,30,0.25)]"
               >
-                <Link href="/careers/openings">
-                  Hiring status
+                <a href="https://app.hrengage.ai/uniqueengineers/unique_engineers_limited/careers/jobs">
+                  View openings
                   <ArrowRight className="size-4 ml-1" aria-hidden />
-                </Link>
+                </a>
               </Button>
               <a
                 href={`mailto:${CAREERS_EMAIL}`}
