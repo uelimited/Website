@@ -21,7 +21,7 @@ const fieldInputClass =
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
   const [reference, setReference] = useState("");
-  const [topic, setTopic] = useState("Project enquiry");
+  const topic = "Project enquiry";
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [showSuccessPopup, setShowSuccessPopup] = useState(false);
@@ -102,8 +102,8 @@ export default function ContactPage() {
           Get in touch.
         </h1>
         <p className="ue-lead" style={{ marginTop: 32 }}>
-          Project enquiry, partnership, or a general question — drop us a note
-          and the right person will respond within two business days.
+          Tell us about your project and the right person will respond within
+          two business days.
         </p>
 
         <div
@@ -189,10 +189,7 @@ export default function ContactPage() {
                 <Label className="text-[13px] text-[color:var(--ink-700)]">
                   What&apos;s this about?
                 </Label>
-                <Select
-                  value={topic}
-                  onValueChange={(value) => setTopic(value ?? topic)}
-                >
+                <Select value={topic}>
                   <SelectTrigger
                     className={
                       fieldInputClass + " w-full data-[size=default]:h-12"
@@ -201,17 +198,7 @@ export default function ContactPage() {
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="Project enquiry">
-                      Project enquiry
-                    </SelectItem>
-                    <SelectItem value="Partnership">Partnership</SelectItem>
-                    <SelectItem value="Careers">Careers</SelectItem>
-                    <SelectItem value="Media or press">
-                      Media or press
-                    </SelectItem>
-                    <SelectItem value="General question">
-                      General question
-                    </SelectItem>
+                    <SelectItem value={topic}>{topic}</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

@@ -3125,28 +3125,28 @@ video {
   }
 }
 
-/* Keep the hero inset and let the video determine its own height. */
+/* ============================================================
+  Hero v2 — tall rounded image card, title overlaid on image
+   ============================================================ */
 .ue-hero-v2 {
-  padding-block: clamp(16px, 2vw, 24px) clamp(32px, 5vw, 64px);
+  padding: 24px 0 64px;
+  background: var(--paper);
 }
 .ue-hero-v2__card {
   position: relative;
-  overflow: hidden;
+  height: calc(100svh - 24px - 64px - 16px); /* fill viewport under header */
+  min-height: 560px;
   border-radius: var(--radius-xl);
+  overflow: hidden;
   background: var(--ink-950);
+  box-shadow: var(--shadow-md);
   isolation: isolate;
 }
-video.ue-hero-v2__image {
-  display: block;
+.ue-hero-v2__image {
   width: 100%;
-  height: auto;
-  aspect-ratio: auto 16 / 9;
-}
-.ue-hero-v2__card:has(> img.ue-hero-v2__image) {
-  aspect-ratio: 16 / 9;
-}
-.ue-hero-v2__image:is(img) {
+  height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .ue-hero-v2__controls {
@@ -3307,6 +3307,17 @@ video.ue-hero-v2__image {
   flex-wrap: wrap;
 }
 @media (max-width: 820px) {
+  .ue-hero-v2 {
+    padding: 16px 0 48px;
+  }
+  .ue-hero-v2__card {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    min-height: 0;
+  }
+  video.ue-hero-v2__image {
+    object-fit: contain;
+  }
   .ue-hero-v2__overlay {
     left: 24px;
     right: 24px;
