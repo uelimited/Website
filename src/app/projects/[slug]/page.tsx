@@ -15,6 +15,7 @@ const valid = (text?: string | null) =>
 function brief(p: Project) {
   return (
     PROJECT_BRIEFS[p.slug] ||
+    p.summary ||
     `${p.scope_tags.filter(valid).join(", ")} works for ${p.name}.`
   );
 }
@@ -127,6 +128,12 @@ export default async function ProjectPage({ params }: Props) {
                     p.project_type}
                 </dd>
               </div>
+              {p.key_metrics?.map((metric) => (
+                <div key={metric.k}>
+                  <dt>{metric.k}</dt>
+                  <dd>{metric.v}</dd>
+                </div>
+              ))}
             </dl>
           )}
         </div>
@@ -164,13 +171,14 @@ export default async function ProjectPage({ params }: Props) {
                   >
                     <Image
                       src={img.src}
-                      alt={`${p.name} — project image ${i + 1}`}
+                      alt={img.alt || `${p.name} — project image ${i + 1}`}
                       fill
                       sizes="(max-width:640px) 100vw,50vw"
                     />
                   </a>
                   <figcaption>
-                    {p.name} · {String(i + 1).padStart(2, "0")}
+                    {img.caption ||
+                      `${p.name} · ${String(i + 1).padStart(2, "0")}`}
                   </figcaption>
                 </figure>
               ))}

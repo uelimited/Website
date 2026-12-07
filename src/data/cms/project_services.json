@@ -1,5 +1,11 @@
 [
   {
+    "project_id": "prj-avon-solar",
+    "service_id": "svc-solar",
+    "is_primary": true,
+    "scope_note": "Commissioned 80.4 kWp rooftop solar EPC"
+  },
+  {
     "project_id": "prj-foxconn",
     "service_id": "svc-hvac",
     "is_primary": true,

@@ -1,5 +1,102 @@
 [
   {
+    "id": "prj-avon-solar",
+    "slug": "avon-engineers-solar",
+    "name": "Avon Engineers Solar Project",
+    "client_name_display": "Avon Engineers",
+    "location_city": "",
+    "location_country": "",
+    "project_type": "Solar",
+    "summary": "Commissioned 80.4 kWp rooftop solar project for Avon Engineers, delivered by Unique Engineers Limited with Saatvik Green Energy Limited 600 Wp modules and a Sungrow 75 kW inverter.",
+    "narrative": [],
+    "scope_tags": ["Solar EPC", "Rooftop solar"],
+    "status": "completed",
+    "featured": false,
+    "hero_image_url": "/projects/avon-engineers-solar/site-04.webp",
+    "hero_image_alt": "Commissioned rooftop solar array at Avon Engineers",
+    "accent": "sun",
+    "key_metrics": [
+      {
+        "k": "EPC",
+        "v": "Unique Engineers Limited"
+      },
+      {
+        "k": "Project capacity",
+        "v": "80.4 kWp"
+      },
+      {
+        "k": "Modules make",
+        "v": "Saatvik Green Energy Limited (600 Wp)"
+      },
+      {
+        "k": "Inverter make",
+        "v": "Sungrow (75 kW)"
+      },
+      {
+        "k": "Status",
+        "v": "Commissioned"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/projects/avon-engineers-solar/site-01.webp",
+        "alt": "Rooftop walkway and fall-arrest lifeline",
+        "caption": "Rooftop walkway and fall-arrest lifeline"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-02.webp",
+        "alt": "Completed rooftop solar array",
+        "caption": "Completed rooftop solar array"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-03.webp",
+        "alt": "Solar modules and access walkways",
+        "caption": "Solar modules and access walkways"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-04.webp",
+        "alt": "Commissioned rooftop solar installation",
+        "caption": "Commissioned rooftop solar installation"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-05.webp",
+        "alt": "Rooftop lightning protection mast",
+        "caption": "Rooftop lightning protection mast"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-06.webp",
+        "alt": "Overview of the installed solar array",
+        "caption": "Overview of the installed solar array"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-07.webp",
+        "alt": "Mounting rails and walkway before module installation",
+        "caption": "Mounting rails and walkway before module installation"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-08.webp",
+        "alt": "Completed solar array at Avon Engineers",
+        "caption": "Completed solar array at Avon Engineers"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-09.webp",
+        "alt": "Electrical cable terminations",
+        "caption": "Electrical cable terminations"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-10.webp",
+        "alt": "Rooftop mounting structure installation",
+        "caption": "Rooftop mounting structure installation"
+      },
+      {
+        "src": "/projects/avon-engineers-solar/site-11.webp",
+        "alt": "Installed solar modules",
+        "caption": "Installed solar modules"
+      }
+    ],
+    "published": true
+  },
+  {
     "id": "prj-foxconn",
     "slug": "foxconn-bangalore",
     "code": "UE-SEM-0650",

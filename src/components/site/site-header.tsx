@@ -60,6 +60,7 @@ export function SiteHeader() {
         "/innovation-ai",
         "/corporate-snapshot",
         "/quality-safety",
+        "/hse",
         "/technology",
         "/approach",
         "/careers",
@@ -156,6 +157,11 @@ function FirmMenu() {
       href: "/approach",
       name: "How we deliver",
       blurb: "Engineering, site execution, quality and safety.",
+    },
+    {
+      href: "/hse",
+      name: "HSE",
+      blurb: "Health, safety and environmental responsibility at every site.",
     },
     {
       href: "/careers",
@@ -350,6 +356,7 @@ function MobileMenu() {
     { href: "/about", label: "Our story" },
     { href: "/leadership", label: "Leadership" },
     { href: "/approach", label: "How we deliver" },
+    { href: "/hse", label: "HSE" },
     { href: "/careers", label: "Careers" },
   ];
   return (
