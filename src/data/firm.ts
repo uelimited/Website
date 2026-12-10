@@ -106,7 +106,7 @@ export const DISCIPLINES = [
   },
   {
     num: "02",
-    slug: "hvac-company-in-gurgaon",
+    slug: "hvac-company-in-india",
     name: "HVAC",
     blurb:
       "Central chillers, VRF, precision cooling, ventilation, thermal storage, geothermal.",
@@ -127,7 +127,7 @@ export const DISCIPLINES = [
   },
   {
     num: "03",
-    slug: "electrical-contractors-in-gurgaon",
+    slug: "industrial-electrical-contractors-in-india",
     name: "Electrical & Lighting",
     blurb:
       "HT/LT distribution, substations, DG sets, UPS, bus trunking, clean-room lighting.",
@@ -170,7 +170,7 @@ export const DISCIPLINES = [
   },
   {
     num: "05",
-    slug: "fire-fighting-contractors-in-gurgaon",
+    slug: "industrial-fire-fighting-contractors-in-india",
     name: "Firefighting & Safety",
     blurb:
       "Hydrant, sprinkler, gas suppression, smoke detection, NBC compliance.",

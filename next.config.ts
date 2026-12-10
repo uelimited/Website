@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
+  },
   async headers() {
     return [
       {
@@ -24,28 +28,20 @@ const nextConfig: NextConfig = {
       { source: "/work", destination: "/projects", permanent: true },
       { source: "/track-record", destination: "/projects", permanent: true },
       {
-        source: "/services/hvac-company-in-india",
-        destination: "/services/hvac-company-in-gurgaon",
+        source: "/services/hvac-company-in-gurgaon/:path*",
+        destination: "/services/hvac-company-in-india/:path*/",
         permanent: true,
       },
       {
-        source: "/services/industrial-fire-fighting-contractors-in-india",
-        destination: "/services/fire-fighting-contractors-in-gurgaon",
+        source: "/services/fire-fighting-contractors-in-gurgaon/:path*",
+        destination:
+          "/services/industrial-fire-fighting-contractors-in-india/:path*/",
         permanent: true,
       },
       {
-        source: "/services/air-conditioning-contractor-in-india",
-        destination: "/services/hvac-company-in-gurgaon",
-        permanent: true,
-      },
-      {
-        source: "/services/industrial-electrical-contractors-in-india",
-        destination: "/services/electrical-contractors-in-gurgaon",
-        permanent: true,
-      },
-      {
-        source: "/services/mepf-contractor-in-india",
-        destination: "/services",
+        source: "/services/electrical-contractors-in-gurgaon/:path*",
+        destination:
+          "/services/industrial-electrical-contractors-in-india/:path*/",
         permanent: true,
       },
     ];

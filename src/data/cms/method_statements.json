@@ -30,14 +30,14 @@
       "id": "electrical",
       "name": "Electrical",
       "description": "Power distribution, protection, earthing, containment, resilience and commissioning.",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "count": 28
     },
     {
       "id": "hvac",
       "name": "HVAC",
       "description": "Hydronic and air systems, cleanrooms, process cooling, validation and occupied-space comfort.",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "count": 29
     },
     {
@@ -963,7 +963,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_01_Medium_Voltage_Incoming_Supply_and_Switchgear.docx",
       "search_text": "EL-MS-01 Medium Voltage Incoming Supply and Switchgear Electrical Power Distribution"
@@ -975,7 +975,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_02_Power_Transformers_Installation_and_Commissioning.docx",
       "search_text": "EL-MS-02 Power Transformers Installation and Commissioning Electrical Power Distribution"
@@ -987,7 +987,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_03_Low_Voltage_Switchboards_and_Distribution_Boards.docx",
       "search_text": "EL-MS-03 Low Voltage Switchboards and Distribution Boards Electrical Power Distribution"
@@ -999,7 +999,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_04_Busbar_Trunking_and_Tap_Off_Distribution.docx",
       "search_text": "EL-MS-04 Busbar Trunking and Tap Off Distribution Electrical Power Distribution"
@@ -1011,7 +1011,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_05_Cable_Containment_Routing_and_Segregation.docx",
       "search_text": "EL-MS-05 Cable Containment Routing and Segregation Electrical Power Distribution"
@@ -1023,7 +1023,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_06_Power_Cable_Installation_Jointing_and_Termination.docx",
       "search_text": "EL-MS-06 Power Cable Installation Jointing and Termination Electrical Power Distribution"
@@ -1035,7 +1035,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Power Distribution",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/01_Power_Distribution/EL_MS_07_Earthing_Bonding_and_Equipotential_Networks.docx",
       "search_text": "EL-MS-07 Earthing Bonding and Equipotential Networks Electrical Power Distribution"
@@ -1047,7 +1047,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Emergency and Critical Power",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/02_Emergency_and_Critical_Power/EL_MS_08_Lightning_Protection_and_Surge_Coordination.docx",
       "search_text": "EL-MS-08 Lightning Protection and Surge Coordination Electrical Emergency and Critical Power"
@@ -1059,7 +1059,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Emergency and Critical Power",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/02_Emergency_and_Critical_Power/EL_MS_09_Standby_Generator_Systems_and_Auxiliaries.docx",
       "search_text": "EL-MS-09 Standby Generator Systems and Auxiliaries Electrical Emergency and Critical Power"
@@ -1071,7 +1071,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Emergency and Critical Power",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/02_Emergency_and_Critical_Power/EL_MS_10_UPS_Systems_and_Battery_Energy_Storage.docx",
       "search_text": "EL-MS-10 UPS Systems and Battery Energy Storage Electrical Emergency and Critical Power"
@@ -1083,7 +1083,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Emergency and Critical Power",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/02_Emergency_and_Critical_Power/EL_MS_11_Automatic_Transfer_Synchronising_and_Load_Shedding.docx",
       "search_text": "EL-MS-11 Automatic Transfer Synchronising and Load Shedding Electrical Emergency and Critical Power"
@@ -1095,7 +1095,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Emergency and Critical Power",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/02_Emergency_and_Critical_Power/EL_MS_12_Motor_Control_Centres_and_Variable_Speed_Drives.docx",
       "search_text": "EL-MS-12 Motor Control Centres and Variable Speed Drives Electrical Emergency and Critical Power"
@@ -1107,7 +1107,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Lighting and Final Circuits",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/03_Lighting_and_Final_Circuits/EL_MS_13_General_and_Architectural_Lighting_Systems.docx",
       "search_text": "EL-MS-13 General and Architectural Lighting Systems Electrical Lighting and Final Circuits"
@@ -1119,7 +1119,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Lighting and Final Circuits",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/03_Lighting_and_Final_Circuits/EL_MS_14_Emergency_Lighting_and_Central_Battery_Systems.docx",
       "search_text": "EL-MS-14 Emergency Lighting and Central Battery Systems Electrical Lighting and Final Circuits"
@@ -1131,7 +1131,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Lighting and Final Circuits",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/03_Lighting_and_Final_Circuits/EL_MS_15_Small_Power_Receptacles_and_Final_Circuits.docx",
       "search_text": "EL-MS-15 Small Power Receptacles and Final Circuits Electrical Lighting and Final Circuits"
@@ -1143,7 +1143,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Lighting and Final Circuits",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/03_Lighting_and_Final_Circuits/EL_MS_16_Lighting_Controls_and_Smart_Building_Integration.docx",
       "search_text": "EL-MS-16 Lighting Controls and Smart Building Integration Electrical Lighting and Final Circuits"
@@ -1155,7 +1155,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Testing Protection and Power Quality",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/04_Testing_Protection_and_Power_Quality/EL_MS_17_Power_Factor_Correction_and_Harmonic_Mitigation.docx",
       "search_text": "EL-MS-17 Power Factor Correction and Harmonic Mitigation Electrical Testing Protection and Power Quality"
@@ -1167,7 +1167,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Testing Protection and Power Quality",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/04_Testing_Protection_and_Power_Quality/EL_MS_18_Energy_Metering_and_Power_Quality_Monitoring.docx",
       "search_text": "EL-MS-18 Energy Metering and Power Quality Monitoring Electrical Testing Protection and Power Quality"
@@ -1179,7 +1179,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Testing Protection and Power Quality",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/04_Testing_Protection_and_Power_Quality/EL_MS_19_Electrical_Testing_Protection_and_Energisation.docx",
       "search_text": "EL-MS-19 Electrical Testing Protection and Energisation Electrical Testing Protection and Power Quality"
@@ -1191,7 +1191,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Semiconductor and Cleanroom",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/05_Semiconductor_and_Cleanroom/EL_MS_20_Cleanroom_Electrical_Distribution_and_Sealed_Penetrations.docx",
       "search_text": "EL-MS-20 Cleanroom Electrical Distribution and Sealed Penetrations Electrical Semiconductor and Cleanroom"
@@ -1203,7 +1203,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Semiconductor and Cleanroom",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/05_Semiconductor_and_Cleanroom/EL_MS_21_Critical_Tool_Power_and_Equipment_Hook_Up.docx",
       "search_text": "EL-MS-21 Critical Tool Power and Equipment Hook Up Electrical Semiconductor and Cleanroom"
@@ -1215,7 +1215,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Industrial and Life Sciences",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/06_Industrial_and_Life_Sciences/EL_MS_22_Hazardous_Area_Electrical_Installations.docx",
       "search_text": "EL-MS-22 Hazardous Area Electrical Installations Electrical Industrial and Life Sciences"
@@ -1227,7 +1227,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Industrial and Life Sciences",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/06_Industrial_and_Life_Sciences/EL_MS_23_Industrial_Power_Distribution_and_Process_Interfaces.docx",
       "search_text": "EL-MS-23 Industrial Power Distribution and Process Interfaces Electrical Industrial and Life Sciences"
@@ -1239,7 +1239,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "Industrial and Life Sciences",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/06_Industrial_and_Life_Sciences/EL_MS_24_GMP_Critical_Power_and_Electrical_Qualification.docx",
       "search_text": "EL-MS-24 GMP Critical Power and Electrical Qualification Electrical Industrial and Life Sciences"
@@ -1251,7 +1251,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "High End Real Estate and Energy",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/07_High_End_Real_Estate_and_Energy/EL_MS_25_Residential_Main_Distribution_and_Metering.docx",
       "search_text": "EL-MS-25 Residential Main Distribution and Metering Electrical High End Real Estate and Energy"
@@ -1263,7 +1263,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "High End Real Estate and Energy",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/07_High_End_Real_Estate_and_Energy/EL_MS_26_Electric_Vehicle_Charging_Infrastructure.docx",
       "search_text": "EL-MS-26 Electric Vehicle Charging Infrastructure Electrical High End Real Estate and Energy"
@@ -1275,7 +1275,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "High End Real Estate and Energy",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/07_High_End_Real_Estate_and_Energy/EL_MS_27_Solar_PV_and_Grid_Tied_Inverter_Integration.docx",
       "search_text": "EL-MS-27 Solar PV and Grid Tied Inverter Integration Electrical High End Real Estate and Energy"
@@ -1287,7 +1287,7 @@
       "library_id": "electrical",
       "library_name": "Electrical",
       "section": "High End Real Estate and Energy",
-      "href": "/services/electrical-contractors-in-gurgaon",
+      "href": "/services/industrial-electrical-contractors-in-india",
       "availability": "Available for technical review on request",
       "source_file": "Electrical_Method_Statements/07_High_End_Real_Estate_and_Energy/EL_MS_28_Integrated_Electrical_Systems_Testing_and_Handover.docx",
       "search_text": "EL-MS-28 Integrated Electrical Systems Testing and Handover Electrical High End Real Estate and Energy"
@@ -1299,7 +1299,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_01_Hydronic_Pipework_Fabrication_and_Pressure_Testing.docx",
       "search_text": "HV-MS-01 Hydronic Pipework Fabrication and Pressure Testing HVAC Hydronic Systems"
@@ -1311,7 +1311,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_02_Chemical_Cleaning_Flushing_and_Water_Treatment.docx",
       "search_text": "HV-MS-02 Chemical Cleaning Flushing and Water Treatment HVAC Hydronic Systems"
@@ -1323,7 +1323,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_03_Chilled_Water_Plant_Installation_and_Start_Up.docx",
       "search_text": "HV-MS-03 Chilled Water Plant Installation and Start Up HVAC Hydronic Systems"
@@ -1335,7 +1335,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_04_Pump_Sets_Headers_and_Hydronic_Distribution.docx",
       "search_text": "HV-MS-04 Pump Sets Headers and Hydronic Distribution HVAC Hydronic Systems"
@@ -1347,7 +1347,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_05_Heat_Rejection_Installation_and_Commissioning.docx",
       "search_text": "HV-MS-05 Heat Rejection Installation and Commissioning HVAC Hydronic Systems"
@@ -1359,7 +1359,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_06_Plate_Heat_Exchangers_and_Energy_Transfer_Stations.docx",
       "search_text": "HV-MS-06 Plate Heat Exchangers and Energy Transfer Stations HVAC Hydronic Systems"
@@ -1371,7 +1371,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Hydronic Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/01_Hydronic_Systems/HV_MS_07_Thermal_Insulation_and_Vapour_Sealing.docx",
       "search_text": "HV-MS-07 Thermal Insulation and Vapour Sealing HVAC Hydronic Systems"
@@ -1383,7 +1383,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_08_Air_Handling_Unit_Installation_and_Commissioning.docx",
       "search_text": "HV-MS-08 Air Handling Unit Installation and Commissioning HVAC Air Systems"
@@ -1395,7 +1395,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_09_Ductwork_Installation_and_Leakage_Testing.docx",
       "search_text": "HV-MS-09 Ductwork Installation and Leakage Testing HVAC Air Systems"
@@ -1407,7 +1407,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_10_Air_Terminal_Devices_and_Duct_Accessories.docx",
       "search_text": "HV-MS-10 Air Terminal Devices and Duct Accessories HVAC Air Systems"
@@ -1419,7 +1419,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_11_Fire_and_Smoke_Damper_Installation_and_Testing.docx",
       "search_text": "HV-MS-11 Fire and Smoke Damper Installation and Testing HVAC Air Systems"
@@ -1431,7 +1431,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_12_Ventilation_and_Smoke_Management_Systems.docx",
       "search_text": "HV-MS-12 Ventilation and Smoke Management Systems HVAC Air Systems"
@@ -1443,7 +1443,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Air Systems",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/02_Air_Systems/HV_MS_13_VRF_and_Direct_Expansion_Refrigerant_Pipework.docx",
       "search_text": "HV-MS-13 VRF and Direct Expansion Refrigerant Pipework HVAC Air Systems"
@@ -1455,7 +1455,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Support and Validation",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/03_Support_and_Validation/HV_MS_14_Vibration_Isolation_and_Restraint_of_HVAC_Plant.docx",
       "search_text": "HV-MS-14 Vibration Isolation and Restraint of HVAC Plant HVAC Support and Validation"
@@ -1467,7 +1467,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Support and Validation",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/03_Support_and_Validation/HV_MS_15_Testing_Adjusting_and_Balancing.docx",
       "search_text": "HV-MS-15 Testing Adjusting and Balancing HVAC Support and Validation"
@@ -1479,7 +1479,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Support and Validation",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/03_Support_and_Validation/HV_MS_16_HVAC_Commissioning_and_Performance_Verification.docx",
       "search_text": "HV-MS-16 HVAC Commissioning and Performance Verification HVAC Support and Validation"
@@ -1491,7 +1491,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Support and Validation",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/03_Support_and_Validation/HV_MS_17_Thermal_Energy_Metering_and_Heat_Calculation.docx",
       "search_text": "HV-MS-17 Thermal Energy Metering and Heat Calculation HVAC Support and Validation"
@@ -1503,7 +1503,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Semiconductor and Cleanroom",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/04_Semiconductor_and_Cleanroom/HV_MS_18_Cleanroom_Air_Handling_and_Fan_Filter_Units.docx",
       "search_text": "HV-MS-18 Cleanroom Air Handling and Fan Filter Units HVAC Semiconductor and Cleanroom"
@@ -1515,7 +1515,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Semiconductor and Cleanroom",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/04_Semiconductor_and_Cleanroom/HV_MS_19_HEPA_Filter_Installation_and_Integrity_Testing.docx",
       "search_text": "HV-MS-19 HEPA Filter Installation and Integrity Testing HVAC Semiconductor and Cleanroom"
@@ -1527,7 +1527,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Semiconductor and Cleanroom",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/04_Semiconductor_and_Cleanroom/HV_MS_20_Clean_Build_Ductwork_and_Recovery_Testing.docx",
       "search_text": "HV-MS-20 Clean Build Ductwork and Recovery Testing HVAC Semiconductor and Cleanroom"
@@ -1539,7 +1539,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Industrial and Process Plant",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/05_Industrial_and_Process_Plant/HV_MS_21_District_Cooling_Distribution_and_Network_Commissioning.docx",
       "search_text": "HV-MS-21 District Cooling Distribution and Network Commissioning HVAC Industrial and Process Plant"
@@ -1551,7 +1551,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Industrial and Process Plant",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/05_Industrial_and_Process_Plant/HV_MS_22_Process_Cooling_Water_and_Closed_Loop_Systems.docx",
       "search_text": "HV-MS-22 Process Cooling Water and Closed Loop Systems HVAC Industrial and Process Plant"
@@ -1563,7 +1563,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Industrial and Process Plant",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/05_Industrial_and_Process_Plant/HV_MS_23_Dust_and_Fume_Extraction_Systems.docx",
       "search_text": "HV-MS-23 Dust and Fume Extraction Systems HVAC Industrial and Process Plant"
@@ -1575,7 +1575,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Pharmaceutical and Life Sciences",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/06_Pharmaceutical_and_Life_Sciences/HV_MS_24_GMP_HVAC_Classification_and_Containment.docx",
       "search_text": "HV-MS-24 GMP HVAC Classification and Containment HVAC Pharmaceutical and Life Sciences"
@@ -1587,7 +1587,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Pharmaceutical and Life Sciences",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/06_Pharmaceutical_and_Life_Sciences/HV_MS_25_HVAC_Qualification_and_Airflow_Visualisation.docx",
       "search_text": "HV-MS-25 HVAC Qualification and Airflow Visualisation HVAC Pharmaceutical and Life Sciences"
@@ -1599,7 +1599,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "Pharmaceutical and Life Sciences",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/06_Pharmaceutical_and_Life_Sciences/HV_MS_26_Low_Humidity_and_Dehumidification_Systems.docx",
       "search_text": "HV-MS-26 Low Humidity and Dehumidification Systems HVAC Pharmaceutical and Life Sciences"
@@ -1611,7 +1611,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "High End Real Estate",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/07_High_End_Real_Estate/HV_MS_27_Residential_Fan_Coil_and_VRF_Distribution.docx",
       "search_text": "HV-MS-27 Residential Fan Coil and VRF Distribution HVAC High End Real Estate"
@@ -1623,7 +1623,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "High End Real Estate",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/07_High_End_Real_Estate/HV_MS_28_Acoustic_and_Vibration_Control_in_Occupied_Spaces.docx",
       "search_text": "HV-MS-28 Acoustic and Vibration Control in Occupied Spaces HVAC High End Real Estate"
@@ -1635,7 +1635,7 @@
       "library_id": "hvac",
       "library_name": "HVAC",
       "section": "High End Real Estate",
-      "href": "/services/hvac-company-in-gurgaon",
+      "href": "/services/hvac-company-in-india",
       "availability": "Available for technical review on request",
       "source_file": "HVAC_Method_Statements/07_High_End_Real_Estate/HV_MS_29_Heat_Recovery_Ventilation_and_Indoor_Air_Quality.docx",
       "search_text": "HV-MS-29 Heat Recovery Ventilation and Indoor Air Quality HVAC High End Real Estate"

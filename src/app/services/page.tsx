@@ -34,6 +34,21 @@ export default function ServicesPage() {
             }))}
           />
           <div className="ue-inner-details">
+            <h2 className="ue-h2">Integrated MEPF and air conditioning.</h2>
+            <p>
+              Explore our coordinated building services scope and dedicated air
+              conditioning capabilities.
+            </p>
+            <TextLink href="/services/mepf-contractor-in-india/">
+              MEPF contracting in India
+            </TextLink>
+            <div style={{ marginTop: 16 }}>
+              <TextLink href="/services/air-conditioning-contractor-in-india/">
+                Air conditioning contracting in India
+              </TextLink>
+            </div>
+          </div>
+          <div className="ue-inner-details">
             <h2 className="ue-h2">Support beyond handover.</h2>
             <p>
               Operations and maintenance help keep installed systems running as

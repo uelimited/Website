@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms",
     ...SERVICES.map((s) => `/services/${s.slug}`),
     "/services/operations-maintenance",
+    "/services/air-conditioning-contractor-in-india",
+    "/services/mepf-contractor-in-india",
     ...getAllServices().flatMap((s) =>
       getCategoriesForService(s.id).map((c) => `/services/${s.slug}/${c.slug}`),
     ),
@@ -37,5 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/why-unique",
     ...VALUE_PAGES.map((p) => `/why-unique/${p.slug}`),
   ];
-  return [...new Set(paths)].map((path) => ({ url: `${SITE.origin}${path}` }));
+  return [...new Set(paths)].map((path) => ({
+    url: `${SITE.origin}${path.endsWith("/") ? path : `${path}/`}`,
+  }));
 }

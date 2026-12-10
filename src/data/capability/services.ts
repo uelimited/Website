@@ -2130,9 +2130,9 @@ const om: ServiceCap = {
 };
 
 export const SERVICE_PAGES: Record<string, ServiceCap> = {
-  "hvac-company-in-gurgaon": hvac,
-  "electrical-contractors-in-gurgaon": electrical,
-  "fire-fighting-contractors-in-gurgaon": fire,
+  "hvac-company-in-india": hvac,
+  "industrial-electrical-contractors-in-india": electrical,
+  "industrial-fire-fighting-contractors-in-india": fire,
   "plumbing-services-in-gurgaon": plumbing,
   ibms: bms,
   "civil-interior-contractors-in-gurgaon": civil,

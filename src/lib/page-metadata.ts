@@ -6,14 +6,15 @@ export function pageMetadata(
   path: string,
   image?: string,
 ): Metadata {
+  const canonicalPath = path.endsWith("/") ? path : `${path}/`;
   return {
     title: `${title} — Unique Engineers`,
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: canonicalPath },
     openGraph: {
       title: `${title} — Unique Engineers`,
       description,
-      url: path,
+      url: canonicalPath,
       siteName: SITE.name,
       type: "website",
       images: image ? [{ url: image }] : [],

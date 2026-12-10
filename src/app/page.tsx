@@ -19,7 +19,7 @@ import { ExecutionLibraryPreview } from "@/components/site/execution-library-pre
 import { CompanyPlatformPreview } from "@/components/site/company-platform-preview";
 
 export const metadata = pageMetadata(
-  "MEPF engineering & contracting",
+  "MEPF Engineering & Contracting in India",
   "Unique Engineers delivers mechanical, electrical, plumbing, fire protection and integrated building services across India.",
   "/",
 );
@@ -47,7 +47,10 @@ export default function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(websiteStructuredData).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(websiteStructuredData).replace(
+            /</g,
+            "\\u003c",
+          ),
         }}
       />
       <HomeHero />

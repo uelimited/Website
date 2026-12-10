@@ -42,7 +42,9 @@
   },
   {
     "id": "svc-hvac",
-    "slug": "hvac-company-in-gurgaon",
+    "slug": "hvac-company-in-india",
+    "seo_title": "HVAC Company in India",
+    "seo_description": "Unique Engineers delivers HVAC engineering, installation and commissioning across India, including chilled-water plants, ventilation and precision cooling.",
     "num": "02",
     "name": "HVAC",
     "blurb": "Central chillers, VRF, precision cooling, ventilation, thermal storage, geothermal.",
@@ -75,7 +77,9 @@
   },
   {
     "id": "svc-electrical",
-    "slug": "electrical-contractors-in-gurgaon",
+    "slug": "industrial-electrical-contractors-in-india",
+    "seo_title": "Industrial Electrical Contractors in India",
+    "seo_description": "Industrial electrical contracting across India: HT/LT distribution, transformers, cabling, lighting, earthing, testing and commissioning by Unique Engineers.",
     "num": "03",
     "name": "Electrical & Lighting",
     "short_name": "Electrical",
@@ -159,7 +163,9 @@
   },
   {
     "id": "svc-firefighting",
-    "slug": "fire-fighting-contractors-in-gurgaon",
+    "slug": "industrial-fire-fighting-contractors-in-india",
+    "seo_title": "Industrial Fire Fighting Contractors in India",
+    "seo_description": "Industrial fire fighting contractors in India for hydrants, sprinklers, fire pumps, detection and suppression systems, from installation to commissioning.",
     "num": "05",
     "name": "Firefighting & Safety",
     "short_name": "Firefighting",

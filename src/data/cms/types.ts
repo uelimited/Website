@@ -31,7 +31,7 @@ export type Accent =
 
 export type Service = {
   id: string;
-  slug: string; // e.g. "hvac-company-in-gurgaon"
+  slug: string; // e.g. "hvac-company-in-india"
   num: string; // "01"–"08"
   name: string; // "HVAC"
   short_name?: string; // optional shorter form for nav
