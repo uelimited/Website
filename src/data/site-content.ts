@@ -4,7 +4,7 @@ export const SITE = {
   name: "Unique Engineers",
   legalName: "Unique Engineers Limited",
   founded: 1992,
-  origin: "https://unique-engineers-website.vercel.app",
+  origin: "https://www.uniqueengineersltd.com",
   email: "info@uelimited.com",
   phone: "+91 124 419 2527",
   phoneHref: "tel:+911244192527",
@@ -21,7 +21,7 @@ export const MAIN_NAV = [
 export const SERVICES = [
   {
     id: "svc-hvac",
-    slug: "hvac-company-in-gurgaon",
+    slug: "hvac-company-in-india",
     name: "HVAC & Mechanical",
     description:
       "Cooling, heating and ventilation for buildings, cleanrooms and industrial processes.",
@@ -37,7 +37,7 @@ export const SERVICES = [
   },
   {
     id: "svc-electrical",
-    slug: "electrical-contractors-in-gurgaon",
+    slug: "industrial-electrical-contractors-in-india",
     name: "Electrical & Critical Power",
     description:
       "Power distribution and resilient electrical systems, from substations to final circuits.",
@@ -53,7 +53,7 @@ export const SERVICES = [
   },
   {
     id: "svc-firefighting",
-    slug: "fire-fighting-contractors-in-gurgaon",
+    slug: "industrial-fire-fighting-contractors-in-india",
     name: "Fire & Life Safety",
     description:
       "Detection, suppression and fire protection coordinated with the building and its operations.",

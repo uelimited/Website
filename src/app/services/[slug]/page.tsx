@@ -46,9 +46,14 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props) {
   const s = content((await params).slug);
-  return s
-    ? pageMetadata(s.name, s.description, `/services/${s.slug}`, s.image)
-    : {};
+  if (!s) return {};
+  const service = getServiceWithCategoriesAndProjects(s.slug)?.service;
+  return pageMetadata(
+    service?.seo_title || s.name,
+    service?.seo_description || s.description,
+    `/services/${s.slug}`,
+    service?.hero_image_url || s.image,
+  );
 }
 
 /**
@@ -80,8 +85,10 @@ export default async function ServicePage({ params }: Props) {
           slug,
           name: s.name,
           eyebrow: "What we do",
-          title: `${s.name}.`,
-          description: plainSentence(s.description),
+          title: `${data?.service.seo_title || s.name}.`,
+          description: plainSentence(
+            data?.service.seo_description || s.description,
+          ),
           image,
           stats: cap.stats,
           blocks: cap.blocks,

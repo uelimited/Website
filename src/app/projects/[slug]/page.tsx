@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ProjectGallery } from "@/components/site/project-gallery";
 import { notFound } from "next/navigation";
 import { getAllProjects, getProjectWithContext } from "@/lib/cms";
 import { PROJECT_BRIEFS } from "@/data/project-briefs";
@@ -15,6 +15,7 @@ const valid = (text?: string | null) =>
 function brief(p: Project) {
   return (
     PROJECT_BRIEFS[p.slug] ||
+    p.summary ||
     `${p.scope_tags.filter(valid).join(", ")} works for ${p.name}.`
   );
 }
@@ -127,6 +128,12 @@ export default async function ProjectPage({ params }: Props) {
                     p.project_type}
                 </dd>
               </div>
+              {p.key_metrics?.map((metric) => (
+                <div key={metric.k}>
+                  <dt>{metric.k}</dt>
+                  <dd>{metric.v}</dd>
+                </div>
+              ))}
             </dl>
           )}
         </div>
@@ -144,58 +151,17 @@ export default async function ProjectPage({ params }: Props) {
           </div>
         </section>
       )}
-      {(gallery.length > 0 || p.video_url) && (
-        <section className="ue-section ue-inner-soft">
-          <div className="ue-container">
-            <div className="ue-inner-head">
-              <div>
-                <p className="ue-eyebrow">Project gallery</p>
-                <h2 className="ue-h2">A closer look at the work.</h2>
-              </div>
-            </div>
-            <div className="ue-inner-gallery">
-              {gallery.map((img, i) => (
-                <figure key={img.src}>
-                  <a
-                    href={img.src}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`Open ${p.name} project image ${i + 1}`}
-                  >
-                    <Image
-                      src={img.src}
-                      alt={`${p.name} — project image ${i + 1}`}
-                      fill
-                      sizes="(max-width:640px) 100vw,50vw"
-                    />
-                  </a>
-                  <figcaption>
-                    {p.name} · {String(i + 1).padStart(2, "0")}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-            {p.video_url && (
-              <video
-                className="ue-inner-video"
-                controls
-                playsInline
-                preload="none"
-                poster={p.hero_image_url || undefined}
-                aria-label={`${p.name} project video`}
-              >
-                <source src={p.video_url} type="video/mp4" />
-                Your browser does not support this video.{" "}
-                <a href={p.video_url}>Open project video</a>
-              </video>
-            )}
-            <p style={{ fontSize: 13, color: "var(--ink-500)", marginTop: 20 }}>
-              Project imagery may include site photographs and architectural
-              visualisations.
-            </p>
-          </div>
-        </section>
-      )}
+      <ProjectGallery
+        name={p.name}
+        photos={gallery}
+        overview={p.hero_image_url ? {
+          src: p.hero_image_url,
+          alt: p.hero_image_alt || p.name,
+          caption: "Project overview",
+          category: "overall",
+        } : undefined}
+        video={p.video_url}
+      />
       <section className="ue-section">
         <div className="ue-container">
           <div style={{ display: "flex", gap: 24, flexWrap: "wrap" }}>
@@ -263,6 +229,16 @@ function DeckProjectPage({ projects }: { projects: CapProject[] }) {
           />
         </div>
       </section>
+      <ProjectGallery
+        name={p.name}
+        photos={[]}
+        overview={p.image ? {
+          src: p.image,
+          alt: p.imageAlt || p.name,
+          caption: "Project overview",
+          category: "overall",
+        } : undefined}
+      />
       <section className="ue-section">
         <div className="ue-container">
           <TextLink href="/projects">Back to all projects</TextLink>

@@ -3,6 +3,7 @@ const LINKS = [
   ["Our story", "/about"],
   ["Leadership", "/leadership"],
   ["How we deliver", "/approach"],
+  ["HSE", "/hse"],
   ["Careers", "/careers"],
 ];
 export function CompanySubnav({ current }: { current: string }) {

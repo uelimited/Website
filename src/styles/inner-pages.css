@@ -163,15 +163,48 @@
 }
 .ue-inner-timeline {
   list-style: none;
-  padding: 0;
   margin: 36px 0 0;
+  padding: 0;
 }
 .ue-inner-timeline li {
+  position: relative;
   display: grid;
   grid-template-columns: 180px 1fr;
   gap: 48px;
   border-top: 1px solid var(--border-color);
-  padding: 32px 0;
+  padding: 32px 0 32px 23px;
+}
+.ue-inner-timeline__track {
+  position: absolute;
+  inset-block: 24px;
+  inset-inline-start: 0;
+  width: 3px;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--ink-100);
+}
+.ue-inner-timeline__fill {
+  display: block;
+  height: 100%;
+  transform-origin: top;
+  background: var(--accent-500);
+}
+@keyframes ue-story-timeline-fill {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-range: entry-crossing) {
+    .ue-inner-timeline li {
+      view-timeline-name: --story-milestone;
+      view-timeline-inset: 40% 25%;
+    }
+    .ue-inner-timeline__fill {
+      animation: ue-story-timeline-fill auto linear both;
+      animation-timeline: --story-milestone;
+      animation-range: entry-crossing;
+    }
+  }
 }
 .ue-inner-timeline time {
   color: var(--accent-500);
@@ -235,27 +268,75 @@
 }
 .ue-inner-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 20px;
 }
 .ue-inner-gallery figure {
   margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 4%);
 }
-.ue-inner-gallery a {
-  display: block;
+.ue-gallery-photo {
   position: relative;
   aspect-ratio: 4/3;
   background: var(--paper-soft);
-  border-radius: 14px;
   overflow: hidden;
 }
 .ue-inner-gallery img {
-  object-fit: contain;
+  object-fit: cover;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ue-inner-gallery figure,
+  .ue-inner-gallery img {
+    transition: transform 220ms ease, box-shadow 220ms ease;
+  }
+  .ue-inner-gallery figure:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgb(0 0 0 / 10%);
+  }
+  .ue-inner-gallery figure:hover img {
+    transform: scale(1.04);
+  }
 }
 .ue-inner-gallery figcaption {
-  font-size: 13px;
+  padding: 14px 16px;
+  font-size: 14px;
+  color: var(--ink-700);
+}
+.ue-gallery-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.ue-gallery-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-700);
+  font-size: 14px;
+  cursor: pointer;
+}
+.ue-gallery-tabs button[data-active] {
+  background: var(--ink-950);
+  border-color: var(--ink-950);
+  color: var(--paper);
+}
+.ue-gallery-tabs span {
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+.ue-gallery-note {
+  margin-top: 20px;
   color: var(--ink-500);
-  margin-top: 12px;
+  font-size: 13px;
 }
 .ue-inner-video {
   width: 100%;
@@ -371,7 +452,7 @@
   .ue-inner-timeline li {
     grid-template-columns: 1fr;
     gap: 14px;
-    padding: 26px 0;
+    padding-block: 26px;
   }
   .ue-inner-hero--image {
     min-height: 440px;
@@ -410,10 +491,6 @@
 }
 .ue-inner-card:focus-visible,
 .ue-inner-link:focus-visible,
-.ue-inner-gallery a:focus-visible {
-  outline: 2px solid var(--accent-500);
-  outline-offset: 4px;
-}
 .ue-work-orderbook[hidden] {
   display: none;
 }

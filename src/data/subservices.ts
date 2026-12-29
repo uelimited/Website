@@ -152,7 +152,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ],
   },
 
-  "hvac-company-in-gurgaon": {
+  "hvac-company-in-india": {
     intro: [
       "HVAC is the largest single-discipline spend on most commercial mandates and the one most visible in a building's running cost. A plant sized by rule-of-thumb runs 30% over-capacity for its life. A plant sized off hourly simulation runs within ±5% and recovers its engineering fee inside a year.",
       "The HVAC desk is simulation-led. Load profiles come from DesignBuilder or IES, equipment selection from manufacturer performance data (not catalogue headline), and commissioning from an independent TAB authority. Every project ships with a stamped air- and water-balance report.",
@@ -268,7 +268,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ],
   },
 
-  "electrical-contractors-in-gurgaon": {
+  "industrial-electrical-contractors-in-india": {
     intro: [
       "Electrical is the discipline that fails quietly until it doesn't. A substation that was sized for the original tenant mix will run for years, and then one retrofit adds 300 kW of IT load and the transformer runs hot for a summer before anyone notices. The approach is to design for the 20-year load, not the day-one load, with metered sub-circuits so changes are visible.",
       "Every electrical package delivered is documented as a single-line diagram, a cable schedule, a protection study and a commissioning log. The protection study is run in ETAP with actual utility fault levels, so downstream breakers coordinate rather than trip in sympathy.",
@@ -514,7 +514,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ],
   },
 
-  "fire-fighting-contractors-in-gurgaon": {
+  "industrial-fire-fighting-contractors-in-india": {
     intro: [
       "A fire system is never exercised on the day it is installed — only when it is needed. Between install and use sits a protocol of weekly inspections, monthly flow tests, quarterly detector walks and annual pump-run certifications. That protocol is built into the handover because, without it, a sprinkler head is an ornament.",
       "Every fire package delivered is engineered against the National Building Code and, where the occupancy demands it, NFPA. The hydraulic calculation is done first; the pipe routing follows from it; and the whole system is flow-tested against the hydraulic model before commissioning sign-off.",

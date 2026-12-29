@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { OVERVIEW } from "@/data/firm";
+import { SITE } from "@/data/site-content";
 import { getAllSectors, getLedgerStatsForSector } from "@/lib/cms";
 import { HomeHero } from "@/components/site/hero-video";
 import { StatsGrid } from "@/components/site/stat-counter";
@@ -18,10 +19,18 @@ import { ExecutionLibraryPreview } from "@/components/site/execution-library-pre
 import { CompanyPlatformPreview } from "@/components/site/company-platform-preview";
 
 export const metadata = pageMetadata(
-  "MEPF engineering & contracting",
+  "MEPF Engineering & Contracting in India",
   "Unique Engineers delivers mechanical, electrical, plumbing, fire protection and integrated building services across India.",
   "/",
 );
+
+const websiteStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: new URL(SITE.origin).hostname.replace(/^www\./, ""),
+  alternateName: SITE.name,
+  url: new URL("/", SITE.origin).href,
+};
 
 export default function HomePage() {
   // Live ledger stats, computed server-side, so the sectors carousel shows
@@ -35,6 +44,15 @@ export default function HomePage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(websiteStructuredData).replace(
+            /</g,
+            "\\u003c",
+          ),
+        }}
+      />
       <HomeHero />
 
       {/* Company overview — lead paragraph + CTA, then six headline figures */}
