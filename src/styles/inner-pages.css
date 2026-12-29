@@ -279,7 +279,9 @@
   background: var(--paper);
   box-shadow: 0 4px 16px rgb(0 0 0 / 4%);
 }
-.ue-gallery-photo {
+.ue-gallery-photo,
+.ue-inner-gallery figure > a {
+  display: block;
   position: relative;
   aspect-ratio: 4/3;
   background: var(--paper-soft);
@@ -287,6 +289,13 @@
 }
 .ue-inner-gallery img {
   object-fit: cover;
+}
+.ue-inner-gallery figure > a img {
+  object-fit: contain;
+}
+.ue-inner-gallery figure > a:focus-visible {
+  outline: 2px solid var(--accent-500);
+  outline-offset: -2px;
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .ue-inner-gallery figure,
