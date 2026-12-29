@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { Inter_Tight, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SITE } from "@/data/site-content";
+
+const googleAnalyticsId = "G-HCLZW9N8DF";
 
 const interTight = Inter_Tight({
   variable: "--font-inter-tight",
@@ -39,6 +42,9 @@ export const metadata: Metadata = {
       "Integrated MEPF engineering and project delivery across India.",
   },
   icons: { icon: "/icon.svg" },
+  verification: {
+    google: "j3CvrGoXhqln2KhJ0Fbw1wnlO5K8gq9PPSV_nrtrGPw",
+  },
 };
 
 export default function RootLayout({
@@ -60,6 +66,18 @@ export default function RootLayout({
         </main>
         <SiteFooter />
         <Analytics />
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { window.dataLayer.push(arguments); }
+            gtag('js', new Date());
+            gtag('config', '${googleAnalyticsId}');
+          `}
+        </Script>
       </body>
     </html>
   );
