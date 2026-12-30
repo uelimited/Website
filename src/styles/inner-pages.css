@@ -279,8 +279,7 @@
   background: var(--paper);
   box-shadow: 0 4px 16px rgb(0 0 0 / 4%);
 }
-.ue-gallery-photo,
-.ue-inner-gallery figure > a {
+.ue-gallery-photo {
   display: block;
   position: relative;
   aspect-ratio: 4/3;
@@ -290,10 +289,10 @@
 .ue-inner-gallery img {
   object-fit: cover;
 }
-.ue-inner-gallery figure > a img {
+.ue-inner-gallery .ue-hse-photo img {
   object-fit: contain;
 }
-.ue-inner-gallery figure > a:focus-visible {
+.ue-hse-photo:focus-visible {
   outline: 2px solid var(--accent-500);
   outline-offset: -2px;
 }
@@ -306,7 +305,7 @@
     transform: translateY(-3px);
     box-shadow: 0 10px 24px rgb(0 0 0 / 10%);
   }
-  .ue-inner-gallery figure:hover img {
+  .ue-inner-gallery figure:hover .ue-gallery-photo:not(.ue-hse-photo) img {
     transform: scale(1.04);
   }
 }
