@@ -285,6 +285,7 @@ export default function HsePage() {
               {photos.map(([id, caption]) => (
                 <figure key={id}>
                   <a
+                    className="ue-gallery-photo ue-hse-photo"
                     href={`/hse/image${id}.webp`}
                     target="_blank"
                     rel="noreferrer"
